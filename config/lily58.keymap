@@ -10,6 +10,13 @@
 #include <dt-bindings/zmk/ext_power.h>
 #include <dt-bindings/zmk/outputs.h>
 
+/* Home row mods: mesmos tempos do TBK Mini. */
+&mt {
+    tapping-term-ms = <170>;
+    quick-tap-ms = <100>;
+    flavor = "tap-preferred";
+};
+
 /*
  * Cygnus 4x6 on the Lily58 matrix. The halves use the Lily58 shield, its pins
  * and its rows and columns. The Cygnus has 54 keys, the Lily58 58, so this
